@@ -1,5 +1,5 @@
 ## Hello, I'm April 👋
-<a href="www.linkedin.com/in/april-angeles-566779121"><img src="https://img.shields.io/badge/-linkedin-0072b1?&sytle=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/april-angeles-566779121/)"><img src="https://img.shields.io/badge/-linkedin-0072b1?&sytle=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
 <!--
 **april-sparkleshines/april-sparkleshines** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
