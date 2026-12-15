@@ -70,7 +70,6 @@ My IT career has led me to develop a passion for cybersecurity, and I am now eag
 </div>
 
 ## Certifications
-[Provide certifications that you have obtained. Use ChatGPT to help create the link - Remove this afterwards]]
 <div>
 <a href="https://www.credly.com/badges/057a260d-cc75-4b10-b05c-b6b2393660a7/public_url"><img src="https://img.shields.io/badge/-GCIH-0072C6?style=for-the-badge&logo=GIAC&logoColor=white" /></a>
 <a href="https://www.credly.com/badges/2ef74075-dded-4686-a6ad-56f12dc36746"><img src="https://img.shields.io/badge/-GSEC-0072C6?style=for-the-badge&logo=GIAC&logoColor=white" /></a>
