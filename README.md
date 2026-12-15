@@ -69,7 +69,15 @@ My IT career has led me to develop a passion for cybersecurity, and I am now eag
     <img src="https://img.shields.io/badge/-Elastic-005571?&style=for-the-badge&logo=Elastic&logoColor=white" />
 </div>
 
+## Certifications
+[Provide certifications that you have obtained. Use ChatGPT to help create the link - Remove this afterwards]]
+<div>
+<a href="https://www.credly.com/badges/057a260d-cc75-4b10-b05c-b6b2393660a7/public_url"><img src="https://img.shields.io/badge/-GCIH-0072C6?style=for-the-badge&logo=GIAC&logoColor=white" /></a>
+<a href="https://www.credly.com/badges/2ef74075-dded-4686-a6ad-56f12dc36746"><img src="https://img.shields.io/badge/-GSEC-0072C6?style=for-the-badge&logo=GIAC&logoColor=white" /></a>
+<a href="https://www.credly.com/badges/464624a5-2328-43fd-9b90-5f47cf66208c"><img src="https://img.shields.io/badge/-GFACT-0072C6?style=for-the-badge&logo=GIAC&logoColor=white" /></a>
+<img src="https://img.shields.io/badge/-ISC2%20CC-006B54?style=for-the-badge&logo=ISC2&logoColor=white" />
+    
 ## Projects
-
+- SANS FOR500: Windows Forensic Analysis. Preparing for GIAC Certified Forensic Examiner (GCFE) Certification
 
 
