@@ -78,6 +78,6 @@ My IT career has led me to develop a passion for cybersecurity, and I am now eag
 <img src="https://img.shields.io/badge/-ISC2%20CC-006B54?style=for-the-badge&logo=ISC2&logoColor=white" />
     
 ## Projects
-- SANS FOR500: Windows Forensic Analysis. Preparing for GIAC Certified Forensic Examiner (GCFE) Certification
+- <a href="https://github.com/april-sparkleshines/Windows-Forensic-Analysis/blob/main/README.md">Windows Forensic Analysis</a>
 
 
